@@ -9,7 +9,7 @@ export default defineConfig({
     // added because frontend and backend are running on different ports
     proxy:{
       "/api":{
-        target:"http://localhost:9000",  // backend server
+        target:"http://localhost:5000",  // backend server
         changeOrigin:true,
       }
     }
